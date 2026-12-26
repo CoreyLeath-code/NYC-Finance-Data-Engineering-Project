@@ -1,4 +1,4 @@
-fastapi>=0.165.0,<1
+fastapi>=0.168.4,<1
 uvicorn>=0.57.0,<1
 numpy>=2.5.5,<3
 scikit-learn>=1.10.0,<1.11
